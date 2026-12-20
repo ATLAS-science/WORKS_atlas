@@ -5,7 +5,8 @@
   data/sources/items.tsv     one row per programme item: year, kind, title, people, source
 
 kind: paper, keynote, invited, panel, talk or session (a session line lists its chairs).
-people: "Name#dblp-id" separated by ";" ("Name#" when dblp has no single person of that name).
+people: "Name#dblp-id" separated by ";" ("Name#" when dblp has no single person of that name);
+        a role in square brackets after the name: "Name [moderator]#dblp-id".
 source: where the item was read (a dblp key, a DOI, or the page of the programme).
 
 Writes data/programs/<id><year>.txt, data/workshops.yaml and the dblp ids at the end of data/people.yaml.
@@ -21,10 +22,15 @@ from atlas_lib import name_key  # noqa: E402
 
 MARK = "# dblp ids, written by tools/import_items.py (do not edit by hand below this line)"
 HOSTS = {"hpdc": "HPDC (ACM International Symposium on High-Performance Parallel and Distributed Computing)",
+         "cluster": "CLUSTER (IEEE International Conference on Cluster Computing)",
+         "europar": "Euro-Par (International European Conference on Parallel and Distributed Computing)",
+         "icpe": "ICPE (ACM/SPEC International Conference on Performance Engineering)",
+         "icdcs": "ICDCS (IEEE International Conference on Distributed Computing Systems)",
          "sc": "SC (International Conference for High Performance Computing, Networking, Storage and Analysis)",
          "icac": "ICAC (International Conference on Autonomic Computing)",
          "ics": "ICS (ACM International Conference on Supercomputing)",
          "dsn": "DSN (IEEE/IFIP International Conference on Dependable Systems and Networks)"}
+ROLE = re.compile(r"\s*\[([a-z ]+)\]$")
 PREFIX = {"paper": "", "keynote": "@keynote ", "invited": "@invited ", "panel": "@panel ", "talk": "@talk ", "session": "@session "}
 
 
@@ -55,17 +61,19 @@ def main():
             for a in r[3].split(";"):
                 n, _, p = a.rpartition("#")
                 if p:
-                    spell[p][n] += 1
+                    spell[p][ROLE.sub("", n)] += 1
     main_name = {p: sorted(c.items(), key=lambda x: (-x[1], x[0]))[0][0] for p, c in spell.items()}
     pid_of = {}
 
     def person(a):
         n, _, p = a.rpartition("#")
+        m = ROLE.search(n)
+        n, role = ROLE.sub("", n), (f" [{m.group(1)}]" if m else "")
         if not p:
-            return n
+            return n + role
         full = f"{main_name[p]} {code(p)}"
         pid_of[full] = p
-        return f"{n} {{{full}}}"
+        return f"{n} {{{full}}}{role}"
     progs = DATA / "programs"
     progs.mkdir(parents=True, exist_ok=True)
     for old in progs.glob("*.txt"):
