@@ -1,0 +1,223 @@
+edition,year,kind,title,people,session,programme
+1,2006,paper,Enabling Web Service extensions for scientific workflows,Srinath Perera; Dennis Gannon,,works2006.txt
+1,2006,paper,A budget constrained scheduling of workflow applications on utility Grids using genetic algorithms,Jia Yu; Rajkumar Buyya,,works2006.txt
+1,2006,paper,Parallel computing patterns for Grid workflows,Cesare Pautasso; Gustavo Alonso,,works2006.txt
+1,2006,paper,High-level composition of QoS-aware Grid workflows: An approach that considers location affinity,Ivona Brandic; Sabri Pllana; Siegfried Benkner,,works2006.txt
+1,2006,paper,Data composition patterns in service-based workflows,Johan Montagnat; Tristan Glatard; Diane Lingrand,,works2006.txt
+1,2006,paper,Accessing biodiversity resources in computational environments from workflow applications,J. S. Pahwa; R. J. White; A. C. Jones; M. Burgess; W. A. Gray; N. J. Fiddian; T. Sutton; P. Brewer; C. Yesson; N. Caithness; A. Culham; F. A. Bisby; M. Scoble; P. Williams; S. Bhagwat,,works2006.txt
+1,2006,paper,A scientific workflow solution to the archiving of digital media,Chien-Yi Hou; Ilkay Altintas; Efrat Jaeger-Frank; Lucas Gilbert; Reagan Moore; Arcot Rajasekar; Richard Marciano,,works2006.txt
+2,2007,paper,A workflow approach to designed reservoir study,Gabrielle Allen; Promita Chakraborty; Dayong Huang; Zhou Lei; John Lewis; Xin Li; Christopher D. White; Xiaoxi Xu; Chongjie Zhang,,works2007.txt
+2,2007,paper,A semantic workflow authoring tool for programming grids,Giuseppe Avellino; Stefano Beco; Barbara Cantalupo; Andrea Cavallini,,works2007.txt
+2,2007,paper,On the black art of designing computational workflows,Yolanda Gil; Pedro A. González-Calero; Ewa Deelman,,works2007.txt
+2,2007,paper,myExperiment: social networking for workflow-using e-scientists,Carole A. Goble; David Charles De Roure,,works2007.txt
+2,2007,paper,WS-VLAM: towards a scalable workflow system on the grid,Vladimir Korkhov; Dmitry Vasyunin; Adianto Wibisono; Víctor Guevara-Masís; Adam Belloum; Cees de Laat; Pieter W. Adriaans; Louis O. Hertzberger,,works2007.txt
+2,2007,paper,Workflow adaptation as an autonomic computing problem,Kevin Lee; Rizos Sakellariou; Norman W. Paton; Alvaro A. A. Fernandes,,works2007.txt
+2,2007,paper,Integrating existing scientific workflow systems: the Kepler/Pegasus example,Nandita Mandal; Ewa Deelman; Gaurang Mehta; Mei-Hui Su; Karan Vahi,,works2007.txt
+2,2007,paper,GRIDCC: real-time workflow system,Andrew Stephen McGough; Asif Akram; Li Guo; Marko Krznaric; Luke Dickens; Dave Colling; Janusz Martyniak; Roger S. Powell; Paul Kyberd; Constantinos Kotsokalis,,works2007.txt
+2,2007,paper,Supporting large-scale science with workflows,Deana D. Pennington,,works2007.txt
+2,2007,paper,Workflow automation for processing plasma fusion simulation data,Norbert Podhorszki; Bertram Ludäscher; Scott Klasky,,works2007.txt
+2,2007,paper,Cache for workflows,Ian J. Taylor; Andrew Harrison; Carlo Mastroianni; Matthew S. Shields,,works2007.txt
+3,2008,paper,CASJobs: A workflow environment designed for large scientific catalogs,Nolan Li; Alex Szalay,,works2008.txt
+3,2008,paper,Pegasus on the virtual grid: a case study of workflow planning over captive resources,Yang-Suk Kee; Eunkyu Byun; Ewa Deelman; Karan Vahi; Jin-Soo Kim,,works2008.txt
+3,2008,paper,A Chemical Workflow Engine for scientific workflows with dynamicity support,Manuel Caeiro; Zsolt Nemeth; Thierry Priol,,works2008.txt
+3,2008,paper,Advanced QoS methods for Grid workflows based on meta-negotiations and SLA-mappings,Ivona Brandic; Dejan Music; Schahram Dustdar; Srikumar Venugopal; Rajkumar Buyya,,works2008.txt
+3,2008,paper,A general and scalable solution for heterogeneous workflow invocation and nesting,Tamas Kukla; Tamas Kiss; Gábor Terstyánszky; Peter Kacsuk,,works2008.txt
+3,2008,paper,A semantic workflow mechanism to realise experimental goals and constraints,Edoardo Pignotti; Peter Edwards; Gary Polhill; Nick Gotts; Alun D. Preece,,works2008.txt
+3,2008,paper,Characterization of scientific workflows,Shishir Bharathi; Ann L. Chervenak; Ewa Deelman; Gaurang Mehta; Mei-Hui Su; Karan Vahi,,works2008.txt
+3,2008,paper,WS-PGRADE: Supporting parameter sweep applications in workflows,Peter Kacsuk; Krisztian Karoczkai; Gabor Hermann; Gergely Sipos; Jozsef Kovacs,,works2008.txt
+3,2008,paper,Monitoring infrastructure for Grid scientific workflows,Bartosz Balis; Marian Bubak,,works2008.txt
+4,2009,paper,Publish/subscribe as a model for scientific workflow interoperability,Ahmed Alqaoud; Ian J. Taylor; Andrew Jones,,works2009.txt
+4,2009,paper,A navigation model for exploring scientific workflow provenance graphs,Manish Kumar Anand; Shawn Bowers; Bertram Ludäscher,,works2009.txt
+4,2009,paper,Scheduling data-intensive workflows on storage constrained resources,Shishir Bharathi; Ann L. Chervenak,,works2009.txt
+4,2009,paper,Pipeline-centric provenance model,Paul Groth; Ewa Deelman; Gideon Juve; Gaurang Mehta; G. Bruce Berriman,,works2009.txt
+4,2009,paper,Web enabling desktop workflow applications,Andrew Harrison; Ian J. Taylor,,works2009.txt
+4,2009,paper,A simulation toolkit to investigate the effects of grid characteristics on workflow completion time,Michael O. McCracken; Allan Snavely,,works2009.txt
+4,2009,paper,A data-driven workflow language for grids based on array programming principles,Johan Montagnat; Benjamin Isnard; Tristan Glatard; Ketan Maheshwari; Mireille Blay-Fornarino,,works2009.txt
+4,2009,paper,Plasma fusion code coupling using scalable I/O services and scientific workflows,Norbert Podhorszki; Scott Klasky; Qing Liu; Ciprian Docan; Manish Parashar; Hasan Abbasi; Jay F. Lofstead; Karsten Schwan; Matthew Wolf; Fang Zheng; Julian Cummings,,works2009.txt
+4,2009,paper,Workflow management for paramedical emergency operations within a mobile-static distributed environment,Adina Riposan; Victor Valeriu Patriciu,,works2009.txt
+4,2009,paper,Workflow representation and runtime based on lazy functional streams,Matthew J. Sottile; Geoffrey C. Hulette; Allen D. Malony,,works2009.txt
+4,2009,paper,Composing and executing parallel data-flow graphs with shell pipes,Edward Walker; Weijia Xu; Vinoth Chandar,,works2009.txt
+4,2009,paper,Kepler + Hadoop: a general architecture facilitating data-intensive applications in scientific workflow systems,Jianwu Wang; Daniel Crawl; Ilkay Altintas,,works2009.txt
+4,2009,paper,Towards scientific workflow patterns,Ustun Yildiz; Adnene Guabtni; Anne H. H. Ngu,,works2009.txt
+4,2009,paper,Scientific workflow design with data assembly lines,Daniel Zinn; Shawn Bowers; Timothy M. McPhillips; Bertram Ludäscher,,works2009.txt
+5,2010,paper,The 5<sup>th</sup> Workshop on Workflows in Support of Large-Scale Science in conjunction with SC 10,Ewa Deelman; Ian Taylor,,works2010.txt
+5,2010,paper,BReW: Blackbox resource selection for e-Science workflows,Yogesh Simmhan; Emad Soroush; Catharine van Ingen; Deb Agarwal; Lavanya Ramakrishnan,,works2010.txt
+5,2010,paper,Using SchedFlow for performance evaluation of workflow applications,Gustavo Martinez; Gustavo Martinez; Elisa Heymann; Miguel Angel Senar; Emilio Luque; Barton P. Miller,,works2010.txt
+5,2010,paper,On optimization of scientific workflows to support streaming applications in distributed network environments,Chase Qishi Wu; Yi Gu; Xukang Lu; Mengxia Zhu; Patrick Brown; Wuyin Lin; Yangang Liu,,works2010.txt
+5,2010,paper,Network resource selection for data transfer processes in scientific workflows,Zhiming Zhao; Paola Grosso; Ralph Koning; Jeroen van der Ham; Cees de Laat,,works2010.txt
+5,2010,paper,A history-tracing XML-based provenance framework for workflows,Michael Gerhards; Adam Belloum; F. Berretz; Volker Sander; S. Skorupa,,works2010.txt
+5,2010,paper,Streaming satellite data to cloud workflows for on-demand computing of environmental data products,Daniel Zinn; Quinn Hart; Bertram Ludäscher; Yogesh Simmhan,,works2010.txt
+5,2010,paper,Workflow-based comparison of two Distributed Computing Infrastructures,Johan Montagnat; Tristan Glatard; Damien Reimert; Ketan Maheshwari; Eddy Caron; Frederic Desprez,,works2010.txt
+5,2010,paper,Linking multiple workflow provenance traces for interoperable collaborative science,Paolo Missier; Bertram Ludäscher; Shawn Bowers; Saumen Dey; Anandarup Sarkar; Biva Shrestha; Ilkay Altintas; Manish Kumar Anand; Carole A. Goble,,works2010.txt
+5,2010,paper,"Taming complex bioinformatics workflows with weaver, makeflow, and starch",Andrew Thrasher; Rory Carmichael; Peter Bui; Li Yu; Douglas Thain; Scott Emrich,,works2010.txt
+6,2011,paper,Scientific workflow reuse through conceptual workflows on the virtual imaging platform,Nadia Cerezo; Johan Montagnat,,works2011.txt
+6,2011,paper,Workflow overhead analysis and optimizations,Weiwei Chen; Ewa Deelman,,works2011.txt
+6,2011,paper,Provenance for MapReduce-based data-intensive workflows,Daniel Crawl; Jianwu Wang; Ilkay Altintas,,works2011.txt
+6,2011,paper,Supporting dynamic parameter sweep in adaptive and user-steered workflow,Jonas Dias; Eduardo S. Ogasawara; Daniel de Oliveira; Fábio Porto; Alvaro L. G. A. Coutinho; Marta Mattoso,,works2011.txt
+6,2011,paper,Optimizing bioinformatics workflows for data analysis using cloud management techniques,Vincent C. Emeakaroha; Pawel P. Labaj; Michael Maurer; Ivona Brandic; David P. Kreil,,works2011.txt
+6,2011,paper,"A new approach for publishing workflows: abstractions, standards, and linked data",Daniel Garijo; Yolanda Gil,,works2011.txt
+6,2011,paper,Provenance opportunities for WS-VLAM: an exploration of an e-science and an e-business approach,Michael Gerhards; Volker Sander; Torsten Matzerath; Adam Belloum; Dmitry Vasyunin; Ammar Benabdelkader,,works2011.txt
+6,2011,paper,Object reuse and exchange for publishing and sharing workflows,Andrew Harrison; Ian Harvey; Andrew Jones; David Rogers; Ian J. Taylor,,works2011.txt
+6,2011,paper,Making data analysis expertise broadly accessible through workflows,Matheus Hauder; Yolanda Gil; Ricky J. Sethi; Yan Liu; Hyunjoon Jo,,works2011.txt
+6,2011,paper,Exploring workflow interoperability tools for neuroimaging data analysis,Vladimir Korkhov; Dagmar Krefting; Tamas Kukla; Gábor Terstyánszky; Matthan W. A. Caan; Sílvia Delgado Olabarriaga,,works2011.txt
+6,2011,paper,IWIR: a language enabling portability across grid workflow systems,Kassian Plankensteiner; Johan Montagnat; Radu Prodan,,works2011.txt
+6,2011,paper,Failure prediction and localization in large scientific workflows,Taghrid Samak; Dan Gunter; Monte Goode; Ewa Deelman; Gaurang Mehta; Fabio Silva; Karan Vahi,,works2011.txt
+6,2011,paper,Characterizing quality of resilience in scientific workflows,Rafael Tolosana-Calasanz; Marco Lackovic; Omer F. Rana; José A. Bañares; Domenico Talia,,works2011.txt
+6,2011,paper,Achieving reproducibility by combining provenance with service and workflow versioning,Simon Woodman; Hugo Hiden; Paul Watson; Paolo Missier,,works2011.txt
+6,2011,paper,AME: an anyscale many-task computing engine,Zhao Zhang; Daniel S. Katz; Matei Ripeanu; Michael Wilde; Ian T. Foster,,works2011.txt
+8,2013,paper,On assisting scientific data curation in collection-based dataflows using labels,Pinar Alper; Carole A. Goble; Khalid Belhajjame,,works2013.txt
+8,2013,paper,The demand for consistent web-based workflow editors,Sandra Gesing; Malcolm P. Atkinson; Iraklis A. Klampanos; Michelle Galea; Michael R. Berthold; Roberto Barbera; Diego Scardaci; Gábor Terstyánszky; Tamas Kiss; Peter Kacsuk,,works2013.txt
+8,2013,paper,Static compiler analysis for workflow provenance,Devarshi Ghoshal; Arun Chauhan; Beth Plale,,works2013.txt
+8,2013,paper,Time-bound analytic tasks on large datasets through dynamic configuration of workflows,Yolanda Gil; Varun Ratnakar; Rishi Verma; Andrew F. Hart; Paul M. Ramirez; Chris Mattmann; Arni Sumarlidason; Samuel L. Park,,works2013.txt
+8,2013,paper,Semantics and provenance for processing element composition in dispel workflows,Eric Griffis; Paul Martin; James Cheney,,works2013.txt
+8,2013,paper,A framework for dynamically generating predictive models of workflow execution,Hugo Hiden; Simon Woodman; Paul Watson,,works2013.txt
+8,2013,paper,On specifying and sharing scientific workflow optimization results using research objects,Sonja Holl; Daniel Garijo; Khalid Belhajjame; Olav Zimmermann; Renato De Giovanni; Matthias Obst; Carole A. Goble,,works2013.txt
+8,2013,paper,Execution time prediction for grid infrastructures based on runtime provenance data,Muhammad Junaid Malik; Thomas Fahringer; Radu Prodan,,works2013.txt
+8,2013,paper,Scalable script-based data analysis workflows on clouds,Fabrizio Marozzo; Domenico Talia; Paolo Trunfio,,works2013.txt
+8,2013,paper,Understanding workflows for distributed computing: nitty-gritty details,Sílvia Delgado Olabarriaga; Mohammad Mahdi Jaghoori; Vladimir Korkhov; Barbera D. C. van Schaik; Antoine H. C. van Kampen,,works2013.txt
+8,2013,paper,Automated packaging of bioinformatics workflows for portability and durability using makeflow,Casey Robinson; Douglas Thain,,works2013.txt
+8,2013,paper,Toward fine-grained online task characteristics estimation in scientific workflows,Rafael Ferreira da Silva; Gideon Juve; Ewa Deelman; Tristan Glatard; Frederic Desprez; Douglas Thain; Benjamin Tovar; Miron Livny,,works2013.txt
+8,2013,paper,Distributed tools deployment and management for multiple galaxy instances in globus genomics,Dinanath Sulakhe; Alex A. Rodriguez; Nick Prozorovsky; Nilesh Kavthekar; Ravi K. Madduri; Amol Parikh; Paul Dave; Lukasz Lacinski; Ian T. Foster,,works2013.txt
+9,2014,paper,Combining workflow templates with a shared space-based execution model,Javier Rojas Balderrama; Matthieu Simonin; Lavanya Ramakrishnan; Valerie C. Hendrix; Christine Morin; Deborah A. Agarwal; Cédric Tedeschi,,works2014.txt
+9,2014,paper,Increasing scientific workflow programming productivity with HyperFlow,Bartosz Balis,,works2014.txt
+9,2014,paper,Sensitivity analysis for time dependent problems: optimal checkpoint-recompute HPC workflows,Varis Carey; Hasan Abbasi; Ivan Rodero; Hemanth Kolla,,works2014.txt
+9,2014,paper,Execution time estimation for workflow scheduling,Artem M. Chirkin; Adam Belloum; Sergey V. Kovalchuk; Marc X. Makkes,,works2014.txt
+9,2014,paper,Workflow management for real-time analysis of lightsource experiments,Jack Deslippe; Abdelilah Essiari; Simon J. Patton; Taghrid Samak; Craig E. Tull; Alexander Hexemer; Dinesh Kumar; Dilworth Parkinson; Polite Stewart,,works2014.txt
+9,2014,paper,Towards workflow ecosystems through semantic and standard representations,Daniel Garijo; Yolanda Gil; Óscar Corcho,,works2014.txt
+9,2014,paper,Workflows in a dashboard: a new generation of usability,Sandra Gesing; Malcolm P. Atkinson; Rosa Filgueira; Ian J. Taylor; Andrew Jones; Vlado Stankovski; Chee Sun Liew; Alessandro Spinuso; Gábor Terstyánszky; Peter Kacsuk,,works2014.txt
+9,2014,paper,User-oriented partial result evaluation in workflow-based science gateways,Mohammad Mahdi Jaghoori; Sara Ramezani; Sílvia Delgado Olabarriaga,,works2014.txt
+9,2014,paper,A performance model to estimate execution time of scientific workflows on the cloud,Ilia Pietri; Gideon Juve; Ewa Deelman; Rizos Sakellariou,,works2014.txt
+9,2014,paper,A cleanup algorithm for implementing storage constraints in scientific workflow executions,Sudarshan Srinivasan; Gideon Juve; Rafael Ferreira da Silva; Karan Vahi; Ewa Deelman,,works2014.txt
+10,2015,paper,Dynamically reconfigurable workflows for time-critical applications,Kieran Evans; Andrew Jones; Alun D. Preece; Francisco Quevedo; David Rogers; Irena Spasic; Ian J. Taylor; Vlado Stankovski; Salman Taherizadeh; Jernej Trnkoczy; George Suciu; Victor Suciu; Paul Martin; Junchao Wang; Zhiming Zhao,,works2015.txt
+10,2015,paper,Towards efficient scheduling of data intensive high energy physics workflows,Mahantesh Halappanavar; Malachi Schram; Luis de la Torre; Kevin J. Barker; Nathan R. Tallent; Darren J. Kerbyson,,works2015.txt
+10,2015,paper,A workflow runtime environment for manycore parallel architectures,Matthias Janetschek; Radu Prodan; Shajulin Benedict,,works2015.txt
+10,2015,paper,Enabling workflow repeatability with virtualization support,Fan Jiang; Claris Castillo; Charles Schmitt; Anirban Mandal; Paul Ruth; Ilya Baldin,,works2015.txt
+10,2015,paper,Orchestrating workflows over heterogeneous networking infrastructures: NEWT: a network edge workflow tool,Joseph P. Macker; Ian J. Taylor,,works2015.txt
+10,2015,paper,Contemporary challenges for data-intensive scientific workflow management systems,Ryan Mork; Paul Martin; Zhiming Zhao,,works2015.txt
+10,2015,paper,Workflow provenance: an analysis of long term storage costs,Simon Woodman; Hugo Hiden; Paul Watson,,works2015.txt
+10,2015,paper,Interlanguage parallel scripting for distributed-memory scientific computing,Justin M. Wozniak; Timothy G. Armstrong; Ketan Maheshwari; Daniel S. Katz; Michael Wilde; Ian T. Foster,,works2015.txt
+10,2015,paper,Co-sites: the autonomous distributed dataflows in collaborative scientific discovery,Yanwei Zhang; Matthew Wolf; Karsten Schwan; Qing Liu; Greg Eisenhauer; Scott Klasky,,works2015.txt
+11,2016,keynote,Using Scientific Workflows for Science and Engineering Optimisation,David Abramson,,works2016.txt
+11,2016,paper,Lessons Learned from Applying Big Data Paradigms to Large Scale Scientific Workflows,Silvina Caino-Lores; Andrei Lapin; Peter G. Kropf; Jesus Carretero,,works2016.txt
+11,2016,paper,Performance Characterization of Scientific Workflows for the Optimal Use of Burst Buffers,Christopher S. Daley; Devarshi Ghoshal; Glenn K. Lockwood; Sudip S. Dosanjh; Lavanya Ramakrishnan; Nicholas J. Wright,,works2016.txt
+11,2016,paper,Towards Serverless Execution of Scientific Workflows - HyperFlow Case Study,Maciej Malawski,,works2016.txt
+11,2016,paper,"Applications of the FACE-IT Data Science Portal and Workflow Engine for Operational Food Quality Prediction and Assessment: Mussel Farm Monitoring in the Bay of Napoli, Italy",Raffaele Montella; Alison Brizius; Diana Di Luccio; Cheryl H. Porter; Joshua Elliott; Ravi K. Madduri; David Kelly; Angelo Riccio; Ian T. Foster,,works2016.txt
+11,2016,paper,Energy-efficient Mapping of Big Data Workflows under Deadline Constraints,Tong Shu; Chase Qishi Wu,,works2016.txt
+11,2016,paper,Using Simple PID Controllers to Prevent and Mitigate Faults in Scientific Workflows,Rafael Ferreira da Silva; Rosa Filgueira; Ewa Deelman; Erola Pairo-Castineira; Ian Michael Overton; Malcolm P. Atkinson,,works2016.txt
+11,2016,paper,SLA-aware Interactive Workflow Assistant for HPC Parameter Sweeping Experiments,Bruno Silva; Marco Aurélio Stelmar Netto; Renato Luiz de Freitas Cunha,,works2016.txt
+11,2016,paper,Integrating Domain-Data Steering with Code-Profiling Tools to Debug Data-Intensive Workflows,Vítor Silva; Leonardo Neves; Renan Souza; Alvaro L. G. A. Coutinho; Daniel de Oliveira; Marta Mattoso,,works2016.txt
+11,2016,paper,Online Input Data Reduction in Scientific Workflows,Renan Souza; Vítor Silva; Alvaro L. G. A. Coutinho; Patrick Valduriez; Marta Mattoso,,works2016.txt
+12,2017,paper,rvGAHP: push-based job submission using reverse SSH connections,Scott Callaghan; Gideon Juve; Karan Vahi; Philip J. Maechling; Thomas H. Jordan; Ewa Deelman,,works2017.txt
+12,2017,paper,Supporting task-level fault-tolerance in HPC workflows by launching MPI jobs inside MPI jobs,Matthieu Dorier; Justin M. Wozniak; Robert B. Ross,,works2017.txt
+12,2017,paper,E-HPC: a library for elastic resource management in HPC environments,William Fox; Devarshi Ghoshal; Abel Souza; Gonzalo P. Rodrigo; Lavanya Ramakrishnan,,works2017.txt
+12,2017,paper,A compiler transformation-based approach to scientific workflow enactment,Matthias Janetschek; Radu Prodan,,works2017.txt
+12,2017,paper,Processing of crowd-sourced data from an internet of floating things,Raffaele Montella; Diana Di Luccio; Livia Marcellino; Ardelio Galletti; Sokol Kosta; Alison Brizius; Ian T. Foster,,works2017.txt
+12,2017,paper,Towards preserving results confidentiality in cloud-based scientific workflows,Isabel Rosseti; Kary A. C. S. Ocaña; Daniel de Oliveira,,works2017.txt
+12,2017,paper,On the use of burst buffers for accelerating data-intensive scientific workflows,Rafael Ferreira da Silva; Scott Callaghan; Ewa Deelman,,works2017.txt
+12,2017,paper,A machine learning approach for modular workflow performance prediction,Alok Singh; Arvind Rao; Shweta Purawat; Ilkay Altintas,,works2017.txt
+13,2018,paper,Planner: Cost-Efficient Execution Plans Placement for Uniform Stream Analytics on Edge and Cloud,Laurent Prosperi; Alexandru Costan; Pedro Silva; Gabriel Antoniu,,works2018.txt
+13,2018,paper,Dynamic Distributed Orchestration of Node-RED IoT Workflows Using a Vector Symbolic Architecture,Christopher Simpkin; Ian Taylor; Daniel Harborne; Graham A. Bent; Alun D. Preece; Ragu K. Ganti,,works2018.txt
+13,2018,paper,A Practical Roadmap for Provenance Capture and Data Analysis in Spark-Based Scientific Workflows,Thaylon Guedes; Vítor Silva; Marta Mattoso; Marcos V. N. Bedo; Daniel de Oliveira,,works2018.txt
+13,2018,paper,LOS: Level Order Sampling for Task Graph Scheduling on Heterogeneous Resources,Carl Witt; Sam Wheating; Ulf Leser,,works2018.txt
+13,2018,paper,Reduction of Workflow Resource Consumption Using a Density-based Clustering Model,Qimin Zhang; Nathaniel Kremer-Herman; Benjamin Tovar; Douglas Thain,,works2018.txt
+13,2018,paper,Flux: Overcoming Scheduling Challenges for Exascale Workflows,Dong H. Ahn; Ned Bass; Albert Chu; Jim Garlick; Mark Grondona; Stephen Herbein; Joseph Koning; Tapasya Patki; Thomas R. W. Scogland; Becky Springmeyer; Michela Taufer,,works2018.txt
+13,2018,paper,WRENCH: A Framework for Simulating Workflow Management Systems,Henri Casanova; Suraj Pandey; James Oeth; Ryan Tanaka; Frederic Suter; Rafael Ferreira da Silva,,works2018.txt
+13,2018,paper,DagOn*: Executing Direct Acyclic Graphs as Parallel Jobs on Anything,Raffaele Montella; Diana Di Luccio; Sokol Kosta,,works2018.txt
+14,2019,paper,A Performance Comparison of Dask and Apache Spark for Data-Intensive Neuroimaging Pipelines,Mathieu Dugré; Valérie Hayot-Sasson; Tristan Glatard,,works2019.txt
+14,2019,paper,A Codesign Framework for Online Data Analysis and Reduction,Kshitij Mehta; Ian T. Foster; Scott Klasky; Bryce Allen; Matthew Wolf; Jeremy Logan; Eric Suchyta; Jong Choi; Keichi Takahashi; Igor Yakushin; Todd S. Munson,,works2019.txt
+14,2019,paper,On a Parallel Spark Workflow for Frequent Itemset Mining Based on Array Prefix-Tree,Xinzheng Niu; Mideng Qian; Chase Qishi Wu; Aiqin Hou,,works2019.txt
+14,2019,paper,Comparing GPU Power and Frequency Capping: A Case Study with the MuMMI Workflow,Tapasya Patki; Zachary Frye; Harsh Bhatia; Francesco Di Natale; James N. Glosli; Helgi I. Ingólfsson; Barry Rountree,,works2019.txt
+14,2019,paper,Provenance Data in the Machine Learning Lifecycle in Computational Science and Engineering,Renan Souza; Patrick Valduriez; Marta Mattoso; Renato Cerqueira; Marco Aurélio Stelmar Netto; Leonardo Azevedo; Vítor Lourenço; Elton F. de Souza Soares; Raphael Thiago; Rafael Brandão; Daniel Civitarese; Emilio Vital Brazil; Márcio Ferreira Moreno,,works2019.txt
+14,2019,paper,A Top-Down Performance Analysis Methodology for Workflows: Tracking Performance Issues from Overview to Individual Operations,Ronny Tschüter; Christian Herold; William R. Williams; Maximilian Knespel; Matthias Weber,,works2019.txt
+15,2020,paper,Enabling Discoverable Trusted Services for Highly Dynamic Decentralized Workflows,Iain Barclay; Christopher Simpkin; Graham A. Bent; Tom La Porta; Declan Millar; Alun D. Preece; Ian J. Taylor; Dinesh C. Verma,,works2020.txt
+15,2020,paper,Runtime vs Scheduler: Analyzing Dask's Overheads,Stanislav Böhm; Jakub Beránek,,works2020.txt
+15,2020,paper,Characterizing Scientific Workflows on HPC Systems using Logs,Devarshi Ghoshal; Brian Austin; Deborah Bard; Christopher S. Daley; Glenn K. Lockwood; Nicholas J. Wright; Lavanya Ramakrishnan,,works2020.txt
+15,2020,paper,Adaptive Optimizations for Stream-based Workflows,Liang Liang; Rosa Filgueira; Yan Yan,,works2020.txt
+15,2020,paper,Applying workflows to scientific projects represented in file system directory tree,Mieszko Makuch; Maciej Malawski; Joanna Kocot; Tomasz Szepieniec,,works2020.txt
+15,2020,paper,Supercomputing with MPI meets the Common Workflow Language standards: an experience report,Rupert W. Nash; Michael R. Crusoe; Max Kontak; Nick Brown,,works2020.txt
+15,2020,paper,Workflow Generation with wfGenes,Mehdi Roozmeh; Ivan Kondov,,works2020.txt
+15,2020,paper,WorkflowHub: Community Framework for Enabling Scientific Workflow Research and Development,Rafael Ferreira da Silva; Loïc Pottier; Tainã Coleman; Ewa Deelman; Henri Casanova,,works2020.txt
+16,2021,invited,FAIR Computational Workflows,Carole A. Goble,,works2021.txt
+16,2021,paper,ExaWorks: Workflows for Exascale,Aymen Al-Saadi; Dong H. Ahn; Yadu N. Babuji; Kyle Chard; James Corbett; Mihael Hategan-Marandiuc; Stephen Herbein; Shantenu Jha; Daniel E. Laney; André Merzky; Todd S. Munson; Michael Salim; Mikhail Titov; Matteo Turilli; Thomas D. Uram; Justin M. Wozniak,,works2021.txt
+16,2021,paper,"Emerging Frameworks for Advancing Scientific Workflows Research, Development, and Education",Henri Casanova; Ewa Deelman; Sandra Gesing; Michael D. Hildreth; Stephen Hudson; William Koch; Jeffrey Larson; Mary Ann McDowell; Natalie Meyers; John-Luke Navarro; George Papadimitriou; Ryan Tanaka; Ian J. Taylor; Douglas Thain; Stefan M. Wild; Rosa Filgueira; Rafael Ferreira da Silva,,works2021.txt
+16,2021,paper,Science Capsule: Towards Sharing and Reproducibility of Scientific Workflows,Devarshi Ghoshal; Ludovico Bianchi; Abdelilah Essiari; Drew Paine; Sarah S. Poon; Michael W. Beach; Alpha T. N'Diaye; Patrick Huck; Lavanya Ramakrishnan,,works2021.txt
+16,2021,paper,The benefits of prefetching for large-scale cloud-based neuroimaging analysis workflows,Valérie Hayot-Sasson; Tristan Glatard; Ariel Rokem,,works2021.txt
+16,2021,paper,A Performance Characterization of Scientific Machine Learning Workflows,Patrycja Krawczuk; George Papadimitriou; Ryan Tanaka; Tu Mai Anh Do; Srujana Subramanya; Shubham Nagarkar; Aditi Jain; Kelsie Lam; Anirban Mandal; Loïc Pottier; Ewa Deelman,,works2021.txt
+16,2021,paper,A Recommender System for Scientific Datasets and Analysis Pipelines,Mandana Mazaheri; Gregory Kiar; Tristan Glatard,,works2021.txt
+16,2021,paper,Not All Tasks Are Created Equal: Adaptive Resource Allocation for Heterogeneous Tasks in Dynamic Workflows,Thanh Son Phung; Logan T. Ward; Kyle Chard; Douglas Thain,,works2021.txt
+16,2021,paper,Intelligent Resource Provisioning for Scientific Workflows and HPC,Benjamin T. Shealy; F. Alex Feltus; Melissa C. Smith,,works2021.txt
+16,2021,paper,A Community Roadmap for Scientific Workflows Research and Development,Rafael Ferreira da Silva; Henri Casanova; Kyle Chard; Ilkay Altintas; Rosa M. Badia; Bartosz Balis; Tainã Coleman; Frederik Coppens; Frank Di Natale; Bjoern Enders; Thomas Fahringer; Rosa Filgueira; Grigori Fursin; Daniel Garijo; Carole A. Goble; Dorran Howell; Shantenu Jha; Daniel S. Katz; Daniel E. Laney; Ulf Leser; Maciej Malawski; Kshitij Mehta; Loïc Pottier; Jonathan Ozik; J. Luc Peterson; Lavanya Ramakrishnan; Stian Soiland-Reyes; Douglas Thain; Matthew Wolf,,works2021.txt
+16,2021,paper,An Adaptive Elasticity Policy For Staging Based In-Situ Processing,Zhe Wang; Matthieu Dorier; Pradeep Subedi; Philip E. Davis; Manish Parashar,,works2021.txt
+16,2021,paper,Dynamic Heterogeneous Task Specification and Execution for In Situ Workflows,Orcun Yildiz; Dmitriy Morozov; Bogdan Nicolae; Tom Peterka,,works2021.txt
+17,2022,invited,Making Easier the Development and Deployment of Application Workflows with eFlows4HPC,Rosa M. Badia,,works2022.txt
+17,2022,paper,"Novel Proposals for FAIR, Automated, Recommendable, and Robust Workflows",Ishan Abhinit; Emily K. Adams; Khairul Alam; Brian Chase; Ewa Deelman; Lev Gorenstein; Stephen Hudson; Tanzima Z. Islam; Jeffrey Larson; Geoffrey Lentner; Anirban Mandal; John-Luke Navarro; Bogdan Nicolae; Line Pouchard; Robert B. Ross; Banani Roy; Mats Rynge; Alexander Serebrenik; Karan Vahi; Stefan M. Wild; Yufeng Xin; Rafael Ferreira da Silva; Rosa Filgueira,,works2022.txt
+17,2022,paper,Challenges of Provenance in Scientific Workflow Management Systems,Khairul Alam; Banani Roy,,works2022.txt
+17,2022,paper,RADICAL-Pilot and Parsl: Executing Heterogeneous Workflows on HPC Platforms,Aymen Al-Saadi; Logan T. Ward; André Merzky; Kyle Chard; Ian T. Foster; Shantenu Jha; Matteo Turilli,,works2022.txt
+17,2022,paper,Co-scheduling Ensembles of In Situ Workflows,Tu Mai Anh Do; Loïc Pottier; Rafael Ferreira da Silva; Frederic Suter; Silvina Caino-Lores; Michela Taufer; Ewa Deelman,,works2022.txt
+17,2022,paper,CardioHPC: Serverless Approaches for Real-Time Heart Monitoring of Thousands of Patients,Marjan Gusev; Sashko Ristov; Andrei Amza; Armin Hohenegger; Radu Prodan; Dimitar Mileski; Pano Gushev; Goran Temelkov,,works2022.txt
+17,2022,paper,A Domain-Specific Composition Environment for Provenance Query of Scientific Workflows,Muhammad Mainul Hossain; Banani Roy; Chanchal K. Roy; Kevin A. Schneider,,works2022.txt
+17,2022,paper,Workflow Anomaly Detection with Graph Neural Networks,Hongwei Jin; Krishnan Raghavan; George Papadimitriou; Cong Wang; Anirban Mandal; Patrycja Krawczuk; Loïc Pottier; Mariam Kiran; Ewa Deelman; Prasanna Balaprakash,,works2022.txt
+17,2022,paper,Events as a Basis for Workflow Scheduling,David Marchant,,works2022.txt
+17,2022,paper,An automated Cryo-EM computational environment on the HPC system using Pegasus WMS,Tomasz Osinski; Mats Rynge; James K. Hong; Karan Vahi; Ruilin Chu; Cesar Sul; Ewa Deelman; Byoung-Do Kim,,works2022.txt
+17,2022,paper,"Automatic, Efficient and Scalable Provenance Registration for FAIR HPC Workflows",Raül Sirvent; Javier Conejero; Francesc Lordan; Jorge Ejarque; Laura Rodríguez-Navas; José María Fernández; Salvador Capella-Gutiérrez; Rosa M. Badia,,works2022.txt
+17,2022,paper,Cross-Facility Workflows: Case Studies with Active Experiments,Nicholas Tyler; Robert A. Knop Jr.; Deborah Bard; Peter Nugent,,works2022.txt
+17,2022,paper,A Domain-Specific Provenance Query Composition Environment for Scientific Workflows,Muhammad Mainul Hossain; Banani Roy; Chanchal K. Roy; Kevin Schneider,,works2022.txt
+17,2022,paper,Modeling Data Integrity Threats for Scientific Workflows Using OSCRP and MITRE ATT&CK®,Emily K. Adams; Anirban Mandal,,works2022.txt
+17,2022,paper,RECUP: A (Meta)data Framework for Reproducing Hybrid Workflows with FAIR,Line Pouchard; Tanzima Z. Islam; Bogdan Nicolae; Rob Ross,,works2022.txt
+17,2022,paper,Recommending Tools and Sub-Workflows for Scientific Workflow Management Systems,Khairul Alam; Banani Roy; Alexander Serebrenik,,works2022.txt
+17,2022,paper,libEnsemble: Flexible Workflows through Dynamic Assignment of Workers and Resources,Stephen Hudson; Jeffrey Larson; John-Luke Navarro; Stefan Wild,,works2022.txt
+17,2022,paper,HyperShell v2: A Better Workflow Automation Tool for Many-Task Computing,Geoffrey Lentner; Lev Gorenstein,,works2022.txt
+18,2023,paper,"End-to-End Workflows for Climate Science: Integrating HPC Simulations, Big Data Processing, and Machine Learning",Donatello Elia; Sonia Scardigno; Jorge Ejarque; Alessandro D’Anca; Gabriele Accarino; Enrico Scoccimarro; Davide Donno; Daniele Peano; Francesco Immorlano; Giovanni Aloisio,,works2023.txt
+18,2023,paper,Accelerating Data-Intensive Seismic Research Through Parallel Workflow Optimization and Federated Cyberinfrastructure,Marcus Adair; Ivan Rodero; Manish Parashar; Diego Melgar,,works2023.txt
+18,2023,paper,A Systematic Mapping Study of Italian Research on Workflows,Marco Aldinucci; Elena Baralis; Valeria Cardellini; Iacopo Colonnelli; Marco Danelutto; Sergio Decherchi; Giuseppe Di Modica; Luca Ferrucci; Marco Gribaudo; Francesco Iannone; Marco Lapegna; Doriana Medic; Giuseppa Muscianisi; Francesca Righetti; Eva Sciacca; Nicola Tonellotto; Mauro Tortonesi; Paolo Trunfio; Tullio Vardanega,,works2023.txt
+18,2023,paper,Transcriptomics Atlas Pipeline: Cloud vs HPC,Piotr Kica; Sabina Lichołai; Maciej Malawski,,works2023.txt
+18,2023,paper,Patterns and Anti-Patterns in Migrating from Legacy Workflows to Workflow Management Systems,Daniela Cassol; Jeff Froula; Edward Kirton; Seung-Jin Sul; Mario Melara; Ramani Kothadia; Elais Player; Setareh Sarrafan; Stephen Chan; Kjiersten Fagnan,,works2023.txt
+18,2023,paper,Scale Composite BaaS Services with AFCL Workflows,Thomas Larcher; Sashko Ristov,,works2023.txt
+18,2023,paper,Laminar: A New Serverless Stream-Based Framework with Semantic Code Search and Code Completion,Zaynab Zahra; Zihao Li; Rosa Filgueira,,works2023.txt
+18,2023,paper,Optimization Toward Efficiency and Stateful of dispel4py,Liang Liang; Heting Zhang; Guang Yang; Thomas Heinis; Rosa Filgueira,,works2023.txt
+18,2023,paper,A data science pipeline synchronisation method for edge-fog-cloud continuum,Dante D. Sanchez-Gallegos; J. L. Gonzalez-Compean; Jesus Carretero; Heidy Marin-Castro,,works2023.txt
+18,2023,paper,TaskVine: Managing In-Cluster Storage for High-Throughput Data Intensive Workflows,Barry Sly-Delgado; Thanh Son Phung; Colin Thomas; David Simonetti; Andrew Hennessee; Benjamin Tovar; Douglas Thain,,works2023.txt
+18,2023,paper,Leveraging Large Language Models to Build and Execute Computational Workflows,Alejandro Duque; Abdullah Syed; Kastan Day; Matthew Berry; Daniel S. Katz; Volodymyr Kindratenko,,works2023.txt
+18,2023,paper,Delivering Rules-Based Workflows for Science,David Marchant; Mark Blomqvist; Philip Jensen; Iben Lilholm; Martin Nørgaard,,works2023.txt
+18,2023,paper,Julia as a Unifying End-to-End Workflow Language on the Frontier Exascale System,William Godoy; Pedro Valero-Lara; Caira Anderson; Katrina Lee; Ana Gainaru; Rafael Ferreira da Silva; Jeffrey Vetter,,works2023.txt
+18,2023,paper,Scaling on Frontier: Uncertainty Quantification Workflow Applications Using ExaWorks to Enable Full System Utilization,Mikhail Titov; Robert Carson; Matthew Rolchigo; John Coleman; James Belak; Matthew Bement; Daniel E. Laney; Matteo Turilli; Shantenu Jha,,works2023.txt
+18,2023,paper,Distributed Data Locality-Aware Job Allocation,Ana Markovic; Dimitris Kolovos; Leandro Soares Indrusiak,,works2023.txt
+18,2023,paper,Fluxion: A Scalable Graph-Based Resource Model for HPC Scheduling Challenges,Tapasya Patki; Dong H. Ahn; Daniel Milroy; Jae-Seung Yeom; Jim Garlick; Mark Grondona; Stephen Herbein; Thomas R. W. Scogland,,works2023.txt
+18,2023,paper,The Common Workflow Scheduler Interface: Status Quo and Future Plans,Fabian Lehmann; Jonathan Bader; Lauritz Thamsen; Ulf Leser,,works2023.txt
+19,2024,invited,Assessing and Advancing the Potential of Quantum Computing: A NASA Case Study,Eleanor Rieffel,,works2024.txt
+19,2024,invited,Workflows on LUMI: Europe's most powerful supercomputer,Tomasz Malkiewicz,,works2024.txt
+19,2024,panel,Future of Scientific Workflows,Silvina Caino-Lores; Anirban Mandal,,works2024.txt
+19,2024,paper,A software Ecosystem for Multi-Level Provenance Management in Large-Scale Scientific Workflows for AI Applications,Gabriele Padovani; Valentine Anantharaj; Ludovica Sacco; Takuya Kurihana; Matteo Bunino; Kalliopi Tsolaki; Maria Girone; Fabrizio Antonio; Carolina Sopranzetti; Massimiliano Fronza; Sandro Fiore,,works2024.txt
+19,2024,paper,Performance Characterization and Provenance of Distributed Task-based Workflows on HPC Platforms,Amal Gueroudji; Chase Phelps; Tanzima Z. Islam; Philip Carns; Shane Snyder; Matthieu Dorier; Robert Ross; Line Pouchard,,works2024.txt
+19,2024,paper,Parsl+CWL: Towards Combining the Python and CWL Ecosystems,Nishchay Karle; Ben Clifford; Yadu N. Babuji; Ryan Chard; Daniel S. Katz; Kyle Chard,,works2024.txt
+19,2024,paper,Towards Generating Contracts for Scientific Data Analysis Workflows,Anh Duc Vu; Timo Kehrer,,works2024.txt
+19,2024,paper,Enabling Low-Overhead HT-HPC Workflows at Extreme Scale using GNU Parallel,Ketan Maheshwari; William Arndt; Ahmad Maroof Karimi; Junqi Yin; Frederic Suter; Seth Johnson; Rafael Ferreira da Silva,,works2024.txt
+19,2024,paper,"Towards a Cohesive Ecosystem of Workflows, Data, Artificial Intelligence, and Humans",Drew Paine; Rajshree Deshmukh; Dan Gunter; Cody O'Donnell; Sarah S. Poon; Lavanya Ramakrishnan,,works2024.txt
+19,2024,paper,Accelerating the Operation of Complex Workflows through Standard Data Interfaces,Taylor Paul; William Regli,,works2024.txt
+19,2024,paper,Trust and Verification of AI-Based Decision Making for Future Scientific Workflows: Challenges and Solutions,Anna Giannakou; Oluwamayowa Amusat; Lavanya Ramakrishnan,,works2024.txt
+19,2024,paper,Integrating Evolutionary Algorithms with Distributed Deep Learning for Optimizing Hyperparameters on HPC Systems,Mark Coletti; Renan Souza; Tyler Skluzacek; Frederic Suter; Rafael Ferreira da Silva,,works2024.txt
+19,2024,paper,Managing Workflow Malleability in Urgent Computing for Earthquake Alerts,Jorge Ejarque; Marisol Monterrubio-Velasco; Cedric Bhihe; Marta Pienkowska; Josep de la Puente; Rosa M. Badia,,works2024.txt
+19,2024,paper,A Microservices Architecture Toolkit for Interconnected Science Ecosystems,Michael J. Brim; Lance Drane; Marshall McDonnell; Christian Engelmann; Addi Malviya Thakur,,works2024.txt
+19,2024,paper,Shepherd: Seamless Integration of Service Workflows into Task-Based Workflows through Log Monitoring,Md Saiful Islam; Douglas Thain,,works2024.txt
+19,2024,paper,Laminar 2.0: Serverless Stream Processing with Enhanced Code Search and Recommendations,Daniel Rotchford; Samuel Evans; Rosa Filgueira,,works2024.txt
+19,2024,paper,Serverless Computing for Dynamic HPC Workflows,Vijay Thurimella,,works2024.txt
+20,2025,keynote,The Evolution of Automation in Science — The Pegasus Perspective,Ewa Deelman,,works2025.txt
+20,2025,panel,Beyond DAGs: Adaptive Streaming Workflows & AI-Driven Workflow Design,Rosa Filgueira,,works2025.txt
+20,2025,panel,Research Without Borders: Bridging the Knowledge Gap,Tainã Coleman,,works2025.txt
+20,2025,panel,Navigating the Future of Scientific Workflows,Silvina Caino-Lores; Anirban Mandal,,works2025.txt
+20,2025,paper,RESILIO : A Scalable and Composable Architecture for Tomographic Reconstruction Workflows,Amal Gueroudji; Matthieu Dorier; Philip Carns; Parth Patel; Tekin Bicer; Robert Latham; Robert Ross; Kyle Chard; Ian T. Foster,,works2025.txt
+20,2025,paper,A Workflow for Error Analysis for Drug Response Prediction via Statistical Standardization and Distribution Analysis,Jake Gwinn; Justin M. Wozniak; Rajeev Jain; Yitan Zhu; Alex Partin; Thomas Brettin; Rick Stevens,,works2025.txt
+20,2025,paper,Integrating and Characterizing HPC Task Runtime Systems for hybrid AI-HPC workloads,André Merzky; Mikhail Titov; Matteo Turilli; Shantenu Jha,,works2025.txt
+20,2025,paper,CAMEO: A Co-design Architecture for Multi-objective Energy System Optimization,Rounak Meyur; Sam Donald; Tonya Martin; Thiagarajan Ramachandran; Sumit Purohit,,works2025.txt
+20,2025,paper,Adapting Classic Scheduling Heuristics for Online Execution under Uncertainty,Jason Chamorro; Gabriel Twigg-Ho; Jared Coleman; Tainã Coleman; Bhaskar Krishnamachari; Mohammadali Khodabandehlou,,works2025.txt
+20,2025,paper,State Machine Orchestration of an HPC Workflow in Cloud,Vanessa Sochat; Loïc Pottier; Daniel Milroy,,works2025.txt
+20,2025,paper,Bridging Speed and Optimality in Job Scheduling: A Hybrid Ant Colony Optimization Approach for Distributed Systems,Hongwei Jin; Pawel Zuk; Krishnan Raghavan; Prachi Jadhav; Aiden Hamade; Ewa Deelman; Prasanna Balaprakash,,works2025.txt
+20,2025,paper,Agentic AI for Simulations Workflows,Vadim Elisseev; Rob Firth; Paul Edwards; Shinnosuke Tanaka; Angela Suriyakumaran; Ardita Shkurti; Pranav Chachara; Massimiliano Esposito,,works2025.txt
+20,2025,paper,"Advancing Search and Automated Workflows for Light-Source Data: Progress, Challenges, and Future Outlook",Ouwamayowa Amusat; Sufi Kaur; Anna Giannakou; Lavanya Ramakrishnan,,works2025.txt
+20,2025,paper,Concurrency Patterns and Primitives in Modern AI/ML Scientific Applications,Nicholson Collier; Amal Gueroudji; Mihael Hategan-Marandiuc; Jonathan Ozik; Justin M. Wozniak,,works2025.txt
+20,2025,paper,Overcoming Dynamic I/O Boundaries: a Double-Sided Streaming Methodology with dispel4py and CAPIO,Marco Edoardo Santimaria; Rosa Filgueira; Doriana Medic; Iacopo Colonnelli; Marco Aldinucci,,works2025.txt
+20,2025,paper,DagOnStore: Reliable Data Management for Workflows on the Computing Continuum with DynoStore and DAGonStar,Dante D. Sanchez-Gallegos; J. L. Gonzalez-Compean; Jesus Carretero; Raffaele Montella,,works2025.txt
+20,2025,paper,LLM Agents for Interactive Workflow Provenance: Reference Architecture and Evaluation Methodology,Renan Souza; Timothy Poteet; Brian Etz; Daniel Rosendo; Amal Gueroudji; Woong Shin; Prasanna Balaprakash; Rafael Ferreira da Silva,,works2025.txt
+20,2025,paper,Do Large Language Models Speak Scientific Workflows?,Orcun Yildiz; Tom Peterka,,works2025.txt
+20,2025,paper,Evaluating the Efficacy of LLM-Based Reasoning for Multiobjective HPC Job Scheduling,Prachi Jadhav; Hongwei Jin; Ewa Deelman; Prasanna Balaprakash,,works2025.txt
+20,2025,paper,The (R)evolution of Scientific Workflows in the Agentic AI Era: Towards Autonomous Science,Woong Shin; Renan Souza; Daniel Rosendo; Frederic Suter; Feiyi Wang; Prasanna Balaprakash; Rafael Ferreira da Silva,,works2025.txt

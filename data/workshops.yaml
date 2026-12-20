@@ -1,0 +1,34 @@
+# All WORKS workshops. Each was held together with a bigger conference (host): hpdc = HPDC (ACM International Symposium on High-Performance Parallel and Distributed Computing), sc = SC (International Conference for High Performance Computing, Networking, Storage and Analysis).
+# In the joint atlas of all conferences the galaxy of this workshop lies partly inside each host galaxy,
+# as much as its share of the editions held there.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number is in the comment
+# year     year it took place
+# dates    dates of the workshop
+# place    city and country: the place of the host conference that year
+# web      the record of the proceedings (dblp page or DOI) or the programme page
+# program  the file in data/programs/ with its papers ("" = not found yet)
+# checked  true when the dates were read and the papers are in
+# host     the conference it was held together with that year
+# Made by tools/import_items.py from data/sources/editions.tsv.
+
+- {n: 1, year: 2006, dates: "June 2006", place: "Paris, France", web: "https://doi.org/10.1109/works.2006.5282346", program: "works2006.txt", checked: true, host: hpdc}   # 1st WORKS
+- {n: 2, year: 2007, dates: "June 25, 2007", place: "Monterey, California, USA", web: "https://doi.org/10.1145/1273360", program: "works2007.txt", checked: true, host: hpdc}   # 2nd WORKS
+- {n: 3, year: 2008, dates: "November 17, 2008", place: "Austin, Texas, USA", web: "https://doi.org/10.1109/works.2008.4723957", program: "works2008.txt", checked: true, host: sc}   # 3rd WORKS
+- {n: 4, year: 2009, dates: "November 16, 2009", place: "Portland, Oregon, USA", web: "https://dblp.org/rec/conf/sc/2009works.html", program: "works2009.txt", checked: true, host: sc}   # 4th WORKS
+- {n: 5, year: 2010, dates: "November 14, 2010", place: "New Orleans, Louisiana, USA", web: "https://doi.org/10.1109/works.2010.5671879", program: "works2010.txt", checked: true, host: sc}   # 5th WORKS
+- {n: 6, year: 2011, dates: "November 14, 2011", place: "Seattle, Washington, USA", web: "https://dl.acm.org/citation.cfm?id=2110497", program: "works2011.txt", checked: true, host: sc}   # 6th WORKS
+- {n: 7, year: 2012, dates: "November 12, 2012", place: "Salt Lake City, Utah, USA", web: "", program: "", checked: false, host: sc}   # 7th WORKS
+- {n: 8, year: 2013, dates: "November 17, 2013", place: "Denver, Colorado, USA", web: "https://dl.acm.org/citation.cfm?id=2534248", program: "works2013.txt", checked: true, host: sc}   # 8th WORKS
+- {n: 9, year: 2014, dates: "November 16, 2014", place: "New Orleans, Louisiana, USA", web: "https://ieeexplore.ieee.org/xpl/conhome/7015729/proceeding", program: "works2014.txt", checked: true, host: sc}   # 9th WORKS
+- {n: 10, year: 2015, dates: "November 15, 2015", place: "Austin, Texas, USA", web: "https://doi.org/10.1145/2822332", program: "works2015.txt", checked: true, host: sc}   # 10th WORKS
+- {n: 11, year: 2016, dates: "November 2016", place: "Salt Lake City, Utah, USA", web: "https://ceur-ws.org/Vol-1800", program: "works2016.txt", checked: true, host: sc}   # 11th WORKS
+- {n: 12, year: 2017, dates: "November 13, 2017", place: "Denver, Colorado, USA", web: "https://dl.acm.org/citation.cfm?id=3150994", program: "works2017.txt", checked: true, host: sc}   # 12th WORKS
+- {n: 13, year: 2018, dates: "November 11, 2018", place: "Dallas, Texas, USA", web: "https://doi.org/10.1109/works.2018.00010", program: "works2018.txt", checked: true, host: sc}   # 13th WORKS
+- {n: 14, year: 2019, dates: "November 17, 2019", place: "Denver, Colorado, USA", web: "https://ieeexplore.ieee.org/xpl/conhome/8937308/proceeding", program: "works2019.txt", checked: true, host: sc}   # 14th WORKS
+- {n: 15, year: 2020, dates: "November 12, 2020", place: "online (SC20, planned for Atlanta, Georgia, USA)", web: "https://doi.org/10.1109/WORKS51914.2020", program: "works2020.txt", checked: true, host: sc}   # 15th WORKS
+- {n: 16, year: 2021, dates: "November 15, 2021", place: "St. Louis, Missouri, USA", web: "https://doi.org/10.1109/WORKS54523.2021", program: "works2021.txt", checked: true, host: sc}   # 16th WORKS
+- {n: 17, year: 2022, dates: "November 2022", place: "Dallas, Texas, USA", web: "https://doi.org/10.1109/WORKS56498.2022", program: "works2022.txt", checked: true, host: sc}   # 17th WORKS
+- {n: 18, year: 2023, dates: "November 2023", place: "Denver, Colorado, USA", web: "https://sc23.supercomputing.org/proceedings/workshops/workshop_sessions.html", program: "works2023.txt", checked: true, host: sc}   # 18th WORKS
+- {n: 19, year: 2024, dates: "November 2024", place: "Atlanta, Georgia, USA", web: "https://sc24.supercomputing.org/proceedings/workshops/workshop_sessions.html", program: "works2024.txt", checked: true, host: sc}   # 19th WORKS
+- {n: 20, year: 2025, dates: "November 17, 2025", place: "St. Louis, Missouri, USA", web: "https://sc25.supercomputing.org/proceedings/workshops/workshop_sessions.html", program: "works2025.txt", checked: true, host: sc}   # 20th WORKS

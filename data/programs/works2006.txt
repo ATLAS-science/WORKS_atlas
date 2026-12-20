@@ -1,0 +1,11 @@
+# WORKS 2006 (1st WORKS), held with HPDC 2006
+# source: Crossref (DOI 10.1109/works.2006) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+Enabling Web Service extensions for scientific workflows | Srinath Perera {Srinath Perera Dblpedxfae}; Dennis Gannon {Dennis Gannon Dblpgxdennisgannon}
+A budget constrained scheduling of workflow applications on utility Grids using genetic algorithms | Jia Yu; Rajkumar Buyya {Rajkumar Buyya Dblpbxrajkumarbuyya}
+Parallel computing patterns for Grid workflows | Cesare Pautasso {Cesare Pautasso Dblppxcesarepautasso}; Gustavo Alonso {Gustavo Alonso Dblpaxgustavoalonso}
+High-level composition of QoS-aware Grid workflows: An approach that considers location affinity | Ivona Brandic {Ivona Brandic Dblphbxcbdg}; Sabri Pllana {Sabri Pllana Dblpeaxbdjc}; Siegfried Benkner {Siegfried Benkner Dblpsxsiegfriedbenkner}
+Data composition patterns in service-based workflows | Johan Montagnat {Johan Montagnat Dblpgexffjf}; Tristan Glatard {Tristan Glatard Dblpjgxefbd}; Diane Lingrand {Diane Lingrand Dblpcbxhada}
+Accessing biodiversity resources in computational environments from workflow applications | J. S. Pahwa; R. J. White; A. C. Jones {A. C. Jones Dblpejxieej}; M. Burgess {M. Burgess Dblpeexhhi}; W. A. Gray {W. A. Gray Dblpgxwagray}; N. J. Fiddian; T. Sutton; P. Brewer {P. Brewer Dblpcgixgeji}; C. Yesson; N. Caithness; A. Culham; F. A. Bisby; M. Scoble; P. Williams {P. Williams Dblpfhxijab}; S. Bhagwat {S. Bhagwat Dblpcdaxhija}
+A scientific workflow solution to the archiving of digital media | Chien-Yi Hou {Chien-Yi Hou Dblphcxeeaf}; Ilkay Altintas {Ilkay Altintas Dblpjfxgehf}; Efrat Jaeger-Frank {Efrat Jaeger-Frank Dblpaaxdgdj}; Lucas Gilbert {Lucas Gilbert Dblpihxfcai}; Reagan Moore; Arcot Rajasekar {Arcot Rajasekar Dblphaxbfji}; Richard Marciano {Richard Marciano Dblpabxfdfj}

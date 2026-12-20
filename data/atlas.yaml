@@ -1,0 +1,21 @@
+# Settings of the WORKS atlas. Read by tools/build_atlas.py.
+id: works
+short: "WORKS"
+name: "Workshop on Workflows in Support of Large-Scale Science"
+edition_word: workshop
+repo: https://github.com/ZeboZebo702/WORKS_atlas
+site: https://zebozebo702.github.io/WORKS_atlas/
+intro: >-
+  Every circle is a person who gave a paper or a talk at WORKS, the Workshop on Workflows in Support of Large-Scale Science:
+  a workshop on scientific workflows: chains of computing steps that run large scientific analyses automatically. It began in 2006 with HPDC in Paris, met with HPDC again in 2007, and has met with SC every year since 2008.
+  It always met together with a bigger conference, but it has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and their authors come from dblp, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the papers of 2012 (its record of the proceedings could not be read yet), the keynotes of most years, and the sessions and session chairs.
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them off
+  with the box “talks, panels and session chairs”.

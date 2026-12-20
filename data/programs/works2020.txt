@@ -1,0 +1,12 @@
+# WORKS 2020 (15th WORKS), held with SC 2020
+# source: dblp (conf/works-ws) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+Enabling Discoverable Trusted Services for Highly Dynamic Decentralized Workflows | Iain Barclay {Iain Barclay Dblpcchxcfea}; Chris Simpkin {Chris Simpkin Dblpcbdxbfbh}; Graham A. Bent {Graham A. Bent Dblpcccxfjij}; Tom La Porta {Tom La Porta Dblplxtomlaporta}; Declan Millar {Declan Millar Dblpcicxhcjd}; Alun D. Preece {Alun D. Preece Dblppxalundpreece}; Ian J. Taylor {Ian J. Taylor Dblpagxdfej}; Dinesh C. Verma {Dinesh C. Verma Dblpefxejij}
+Runtime vs Scheduler: Analyzing Dask's Overheads | Stanislav Böhm {Stanislav Böhm Dblpccxgbih}; Jakub Beránek {Jakub Beránek Dblpcbixiiab}
+Characterizing Scientific Workflows on HPC Systems using Logs | Devarshi Ghoshal {Devarshi Ghoshal Dblpbgxjgdg}; Brian Austin {Brian Austin Dblpdixeafa}; Deborah Bard {Deborah Bard Dblpcacxbihh}; Christopher S. Daley {Christopher S. Daley Dblpbfxjdaj}; Glenn K. Lockwood {Glenn K. Lockwood Dblpbeixbccj}; Nicholas J. Wright {Nicholas J. Wright Dblpcaxhadg}; Lavanya Ramakrishnan {Lavanya Ramakrishnan Dblpiaxbgja}
+Adaptive Optimizations for Stream-based Workflows | Liang Liang {Liang Liang Dblpgcxbafc}; Rosa Filgueira {Rosa Filgueira Dblpdhxeghc}; Yan Yan {Yan Yan Dblpbdxdjfd}
+Applying workflows to scientific projects represented in file system directory tree | Mieszko Makuch {Mieszko Makuch Dblpcicxhedj}; Maciej Malawski {Maciej Malawski Dblphaxeadc}; Joanna Kocot {Joanna Kocot Dblpdbxbaec}; Tomasz Szepieniec {Tomasz Szepieniec Dblpdixbcgc}
+Supercomputing with MPI meets the Common Workflow Language standards: an experience report | Rupert W. Nash {Rupert W. Nash Dblpbbjxfacf}; Michael R. Crusoe {Michael R. Crusoe Dblpibxbfbg}; Max Kontak {Max Kontak Dblpcfbxdbij}; Nick Brown {Nick Brown Dblpbcdxgbbhyc}
+Workflow Generation with wfGenes | Mehdi Roozmeh {Mehdi Roozmeh Dblpbibxafah}; Ivan Kondov {Ivan Kondov Dblphgxeeif}
+WorkflowHub: Community Framework for Enabling Scientific Workflow Research and Development | Rafael Ferreira da Silva {Rafael Ferreira da Silva Dblpaixbaaea}; Loïc Pottier {Loïc Pottier Dblpchxgdge}; Tainã Coleman {Tainã Coleman Dblpchexajah}; Ewa Deelman {Ewa Deelman Dblpdxewadeelman}; Henri Casanova {Henri Casanova Dblpcfxggag}
