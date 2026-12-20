@@ -1,0 +1,22 @@
+# One row per edition of WORKS. Read by tools/import_items.py.
+n	year	own_number	host	dates	place	web
+1	2006	1	hpdc	June 2006	Paris, France	https://doi.org/10.1109/works.2006.5282346
+2	2007	2	hpdc	June 25, 2007	Monterey, California, USA	https://doi.org/10.1145/1273360
+3	2008	3	sc	November 17, 2008	Austin, Texas, USA	https://doi.org/10.1109/works.2008.4723957
+4	2009	4	sc	November 16, 2009	Portland, Oregon, USA	https://dblp.org/rec/conf/sc/2009works.html
+5	2010	5	sc	November 14, 2010	New Orleans, Louisiana, USA	https://doi.org/10.1109/works.2010.5671879
+6	2011	6	sc	November 14, 2011	Seattle, Washington, USA	https://dl.acm.org/citation.cfm?id=2110497
+7	2012	7	sc	November 12, 2012	Salt Lake City, Utah, USA	
+8	2013	8	sc	November 17, 2013	Denver, Colorado, USA	https://dl.acm.org/citation.cfm?id=2534248
+9	2014	9	sc	November 16, 2014	New Orleans, Louisiana, USA	https://ieeexplore.ieee.org/xpl/conhome/7015729/proceeding
+10	2015	10	sc	November 15, 2015	Austin, Texas, USA	https://doi.org/10.1145/2822332
+11	2016	11	sc	November 2016	Salt Lake City, Utah, USA	https://ceur-ws.org/Vol-1800
+12	2017	12	sc	November 13, 2017	Denver, Colorado, USA	https://dl.acm.org/citation.cfm?id=3150994
+13	2018	13	sc	November 11, 2018	Dallas, Texas, USA	https://doi.org/10.1109/works.2018.00010
+14	2019	14	sc	November 17, 2019	Denver, Colorado, USA	https://ieeexplore.ieee.org/xpl/conhome/8937308/proceeding
+15	2020	15	sc	November 12, 2020	online (SC20, planned for Atlanta, Georgia, USA)	https://doi.org/10.1109/WORKS51914.2020
+16	2021	16	sc	November 15, 2021	St. Louis, Missouri, USA	https://doi.org/10.1109/WORKS54523.2021
+17	2022	17	sc	November 2022	Dallas, Texas, USA	https://doi.org/10.1109/WORKS56498.2022
+18	2023	18	sc	November 2023	Denver, Colorado, USA	https://sc23.supercomputing.org/proceedings/workshops/workshop_sessions.html
+19	2024	19	sc	November 2024	Atlanta, Georgia, USA	https://sc24.supercomputing.org/proceedings/workshops/workshop_sessions.html
+20	2025	20	sc	November 17, 2025	St. Louis, Missouri, USA	https://sc25.supercomputing.org/proceedings/workshops/workshop_sessions.html

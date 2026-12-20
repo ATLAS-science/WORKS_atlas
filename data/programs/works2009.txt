@@ -1,0 +1,18 @@
+# WORKS 2009 (4th WORKS), held with SC 2009
+# source: dblp (conf/sc) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+Publish/subscribe as a model for scientific workflow interoperability | Ahmed Alqaoud {Ahmed Alqaoud Dblpbdxhffe}; Ian J. Taylor {Ian J. Taylor Dblpagxdfej}; Andrew Jones {Andrew Jones Dblpbfxgjbf}
+A navigation model for exploring scientific workflow provenance graphs | Manish Kumar Anand {Manish Kumar Anand Dblpcfxehdh}; Shawn Bowers {Shawn Bowers Dblpfixfhg}; Bertram Ludäscher {Bertram Ludäscher Dblplxbertramludascher}
+Scheduling data-intensive workflows on storage constrained resources | Shishir Bharathi {Shishir Bharathi Dblpjixdhgd}; Ann L. Chervenak {Ann Chervenak Dblpbhxbgej}
+Pipeline-centric provenance model | Paul Groth {Paul Groth Dblpgxptgroth}; Ewa Deelman {Ewa Deelman Dblpdxewadeelman}; Gideon Juve {Gideon Juve Dblpdaxhffe}; Gaurang Mehta {Gaurang Mehta Dblpmxgaurangmehta}; G. Bruce Berriman {G. Bruce Berriman Dblpcbxgbfa}
+Web enabling desktop workflow applications | Andrew Harrison {Andrew Harrison Dblpiexbcedyb}; Ian J. Taylor {Ian J. Taylor Dblpagxdfej}
+A simulation toolkit to investigate the effects of grid characteristics on workflow completion time | Michael O. McCracken {Michael O. McCracken Dblpcbxcheb}; Allan Snavely {Allan Snavely Dblpffxbbde}
+A data-driven workflow language for grids based on array programming principles | Johan Montagnat {Johan Montagnat Dblpgexffjf}; Benjamin Isnard {Benjamin Isnard Dblpaexhffc}; Tristan Glatard {Tristan Glatard Dblpjgxefbd}; Ketan Maheshwari {Ketan Maheshwari Dblpjfxhffb}; Mireille Blay-Fornarino {Mireille Blay-Fornarino Dblpbxmireilleblayfornarino}
+Plasma fusion code coupling using scalable I/O services and scientific workflows | Norbert Podhorszki {Norbert Podhorszki Dblpcixcha}; Scott Klasky {Scott Klasky Dblpedxbhfd}; Qing Liu {Qing Liu Dblpfdxeeibyc}; Ciprian Docan {Ciprian Docan Dblpcgxeebb}; Manish Parashar {Manish Parashar Dblppxmanishparashar}; Hasan Abbasi {Hasan Abbasi Dblphjxecgb}; Jay F. Lofstead {Jay F. Lofstead Dblpdexgicd}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}; Matthew Wolf {Matthew Wolf Dblpbfxede}; Fang Zheng {Fang Zheng Dblpcjxfadhyd}; Julian Cummings {Julian Cummings Dblpcxjuliancummings}
+Workflow management for paramedical emergency operations within a mobile-static distributed environment | Adina Riposan {Adina Riposan Dblpfgxhffc}; Victor Valeriu Patriciu {Victor Valeriu Patriciu Dblpabxhcgh}
+Workflow representation and runtime based on lazy functional streams | Matthew J. Sottile {Matthew J. Sottile Dblpjcxeajh}; Geoffrey C. Hulette {Geoffrey C. Hulette Dblpaixhffd}; Allen D. Malony {Allen D. Malony Dblpdfxehgb}
+Composing and executing parallel data-flow graphs with shell pipes | Edward Walker {Edward Walker Dblpaexceie}; Weijia Xu {Weijia Xu Dblpgixeiig}; Vinoth Chandar {Vinoth Chandar Dblpbexhffe}
+Kepler + Hadoop: a general architecture facilitating data-intensive applications in scientific workflow systems | Jianwu Wang {Jianwu Wang Dblpbibxcehbyb}; Daniel Crawl {Daniel Crawl Dblpebxdfej}; Ilkay Altintas {Ilkay Altintas Dblpjfxgehf}
+Towards scientific workflow patterns | Ustun Yildiz {Ustun Yildiz Dblpigxcij}; Adnene Guabtni {Adnene Guabtni Dblpadxgdba}; Anne H. H. Ngu {Anne H. H. Ngu Dblpnxannehhngu}
+Scientific workflow design with data assembly lines | Daniel Zinn {Daniel Zinn Dblpggxhia}; Shawn Bowers {Shawn Bowers Dblpfixfhg}; Timothy M. McPhillips {Timothy M. McPhillips Dblpbhxbaeh}; Bertram Ludäscher {Bertram Ludäscher Dblplxbertramludascher}

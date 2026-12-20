@@ -1,0 +1,13 @@
+# WORKS 2008 (3rd WORKS), held with SC 2008
+# source: Crossref (DOI 10.1109/works.2008) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+CASJobs: A workflow environment designed for large scientific catalogs | Nolan Li {Nolan Li Dblpifxddci}; Alex Szalay {Alex Szalay Dblpsxalexandersszalay}
+Pegasus on the virtual grid: a case study of workflow planning over captive resources | Yang-Suk Kee {Yang-Suk Kee Dblpibxfihb}; Eunkyu Byun; Ewa Deelman {Ewa Deelman Dblpdxewadeelman}; Karan Vahi {Karan Vahi Dblpehxbed}; Jin-Soo Kim
+A Chemical Workflow Engine for scientific workflows with dynamicity support | Manuel Caeiro {Manuel Caeiro Dblpcxmanuelcaeiro}; Zsolt Nemeth {Zsolt Nemeth Dblphexcjbi}; Thierry Priol {Thierry Priol Dblpbjxbffi}
+Advanced QoS methods for Grid workflows based on meta-negotiations and SLA-mappings | Ivona Brandic {Ivona Brandic Dblphbxcbdg}; Dejan Music {Dejan Music Dblpcgxhceh}; Schahram Dustdar {Schahram Dustdar Dblpdxsdustdar}; Srikumar Venugopal {Srikumar Venugopal Dblpaaxedje}; Rajkumar Buyya {Rajkumar Buyya Dblpbxrajkumarbuyya}
+A general and scalable solution for heterogeneous workflow invocation and nesting | Tamas Kukla {Tamas Kukla Dblpjexhgbd}; Tamas Kiss {Tamas Kiss Dblpfexfcjh}; Gabor Terstyanszky {Gábor Terstyánszky Dblpehxbfib}; Peter Kacsuk {Peter Kacsuk Dblpjfxbgfg}
+A semantic workflow mechanism to realise experimental goals and constraints | Edoardo Pignotti {Edoardo Pignotti Dblpcfxcejg}; Peter Edwards {Peter Edwards Dblpexpedwards}; Gary Polhill {Gary Polhill Dblpecxfecg}; Nick Gotts {Nick Gotts Dblpjfxjje}; Alun Preece {Alun D. Preece Dblppxalundpreece}
+Characterization of scientific workflows | Shishir Bharathi {Shishir Bharathi Dblpjixdhgd}; Ann Chervenak {Ann Chervenak Dblpbhxbgej}; Ewa Deelman {Ewa Deelman Dblpdxewadeelman}; Gaurang Mehta {Gaurang Mehta Dblpmxgaurangmehta}; Mei-Hui Su {Mei-Hui Su Dblpjexfgdh}; Karan Vahi {Karan Vahi Dblpehxbed}
+WS-PGRADE: Supporting parameter sweep applications in workflows | Peter Kacsuk {Peter Kacsuk Dblpjfxbgfg}; Krisztian Karoczkai {Krisztian Karoczkai Dblpaaxbbege}; Gabor Hermann {Gabor Hermann Dblpaaxgdbi}; Gergely Sipos {Gergely Sipos Dblpgfxgcjh}; Jozsef Kovacs
+Monitoring infrastructure for Grid scientific workflows | Bartosz Balis {Bartosz Balis Dblpcgxiae}; Marian Bubak {Marian Bubak Dblpiixdgd}

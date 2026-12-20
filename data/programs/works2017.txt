@@ -1,0 +1,12 @@
+# WORKS 2017 (12th WORKS), held with SC 2017
+# source: dblp (conf/sc) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+rvGAHP: push-based job submission using reverse SSH connections | Scott Callaghan {Scott Callaghan Dblpgfxgffi}; Gideon Juve {Gideon Juve Dblpdaxhffe}; Karan Vahi {Karan Vahi Dblpehxbed}; Philip J. Maechling {Philip J. Maechling Dblpfgxcjbd}; Thomas H. Jordan {Thomas H. Jordan Dblpbdgxhjfa}; Ewa Deelman {Ewa Deelman Dblpdxewadeelman}
+Supporting task-level fault-tolerance in HPC workflows by launching MPI jobs inside MPI jobs | Matthieu Dorier {Matthieu Dorier Dblpeexjaic}; Justin M. Wozniak {Justin M. Wozniak Dblpadxehie}; Robert B. Ross {Robert B. Ross Dblprxrbross}
+E-HPC: a library for elastic resource management in HPC environments | William Fox {William Fox Dblpbibxaeef}; Devarshi Ghoshal {Devarshi Ghoshal Dblpbgxjgdg}; Abel Souza {Abel Souza Dblpcbfxcdje}; Gonzalo P. Rodrigo {Gonzalo P. Rodrigo Dblpbgdxffdi}; Lavanya Ramakrishnan {Lavanya Ramakrishnan Dblpiaxbgja}
+A compiler transformation-based approach to scientific workflow enactment | Matthias Janetschek {Matthias Janetschek Dblpbddxfhfe}; Radu Prodan {Radu Prodan Dblpedxbhfe}
+Processing of crowd-sourced data from an internet of floating things | Raffaele Montella {Raffaele Montella Dblpbfxgfdd}; Diana Di Luccio {Diana Di Luccio Dblpbjgxaife}; Livia Marcellino {Livia Marcellino Dblpaexbageg}; Ardelio Galletti {Ardelio Galletti Dblpdcxjjih}; Sokol Kosta {Sokol Kosta Dblpcbxjaag}; Alison Brizius {Alison Brizius Dblpbgbxgggc}; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}
+Towards preserving results confidentiality in cloud-based scientific workflows | Isabel Rosseti {Isabel Rosseti Dblpecxggci}; Kary A. C. S. Ocaña {Kary A. C. S. Ocaña Dblphfxccig}; Daniel de Oliveira {Daniel de Oliveira Dblpgixhffdyb}
+On the use of burst buffers for accelerating data-intensive scientific workflows | Rafael Ferreira da Silva {Rafael Ferreira da Silva Dblpaixbaaea}; Scott Callaghan {Scott Callaghan Dblpgfxgffi}; Ewa Deelman {Ewa Deelman Dblpdxewadeelman}
+A machine learning approach for modular workflow performance prediction | Alok Singh {Alok Singh Dblpbggxfeij}; Arvind Rao {Arvind Rao Dblpjjxhdhd}; Shweta Purawat {Shweta Purawat Dblpbgfxjbhb}; Ilkay Altintas {Ilkay Altintas Dblpjfxgehf}
