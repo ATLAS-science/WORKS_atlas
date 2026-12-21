@@ -43,7 +43,7 @@ edition,year,kind,title,people,session,programme
 5,2010,paper,The 5<sup>th</sup> Workshop on Workflows in Support of Large-Scale Science in conjunction with SC 10,Ewa Deelman; Ian Taylor,,works2010.txt
 5,2010,paper,BReW: Blackbox resource selection for e-Science workflows,Yogesh Simmhan; Emad Soroush; Catharine van Ingen; Deb Agarwal; Lavanya Ramakrishnan,,works2010.txt
 5,2010,paper,Using SchedFlow for performance evaluation of workflow applications,Gustavo Martinez; Gustavo Martinez; Elisa Heymann; Miguel Angel Senar; Emilio Luque; Barton P. Miller,,works2010.txt
-5,2010,paper,On optimization of scientific workflows to support streaming applications in distributed network environments,Chase Qishi Wu; Yi Gu; Xukang Lu; Mengxia Zhu; Patrick Brown; Wuyin Lin; Yangang Liu,,works2010.txt
+5,2010,paper,On optimization of scientific workflows to support streaming applications in distributed network environments,Qishi Wu; Yi Gu; Xukang Lu; Mengxia Zhu; Patrick Brown; Wuyin Lin; Yangang Liu,,works2010.txt
 5,2010,paper,Network resource selection for data transfer processes in scientific workflows,Zhiming Zhao; Paola Grosso; Ralph Koning; Jeroen van der Ham; Cees de Laat,,works2010.txt
 5,2010,paper,A history-tracing XML-based provenance framework for workflows,Michael Gerhards; Adam Belloum; F. Berretz; Volker Sander; S. Skorupa,,works2010.txt
 5,2010,paper,Streaming satellite data to cloud workflows for on-demand computing of environmental data products,Daniel Zinn; Quinn Hart; Bertram Ludäscher; Yogesh Simmhan,,works2010.txt
@@ -65,6 +65,18 @@ edition,year,kind,title,people,session,programme
 6,2011,paper,Characterizing quality of resilience in scientific workflows,Rafael Tolosana-Calasanz; Marco Lackovic; Omer F. Rana; José A. Bañares; Domenico Talia,,works2011.txt
 6,2011,paper,Achieving reproducibility by combining provenance with service and workflow versioning,Simon Woodman; Hugo Hiden; Paul Watson; Paolo Missier,,works2011.txt
 6,2011,paper,AME: an anyscale many-task computing engine,Zhao Zhang; Daniel S. Katz; Matei Ripeanu; Michael Wilde; Ian T. Foster,,works2011.txt
+7,2012,paper,Evaluating Workflow Tools with SDAG,Muhammad Ali Amer; Robert Lucas,,works2012.txt
+7,2012,paper,Predicting the Execution Time of Workflow Activities Based on Their Input Features,Tudor Miu; Paolo Missier,,works2012.txt
+7,2012,paper,A Workflow-Based Network Advisor for Data Movement with End-to-End Performance Optimization,Patrick Brown; Mengxia Zhu; Qishi Wu; Daqing Yun; Jason Zurawski,,works2012.txt
+7,2012,paper,Peer-to-Peer Data Sharing for Scientific Workflows on Amazon EC2,Rohit Agarwal; Gideon Juve; Ewa Deelman,,works2012.txt
+7,2012,paper,Re-Using Workflow Fragments across Multiple Data Domains,Ricky J. Sethi; Hyunjoon Jo; Yolanda Gil,,works2012.txt
+7,2012,paper,Hypermedia Workflow: A New Approach to Data-Driven Scientific Workflows,Bartosz Balis,,works2012.txt
+7,2012,paper,A General Approach to Real-Time Workflow Monitoring,Karan Vahi; Ian Harvey; Taghrid Samak; Dan Gunter; Kieran Evans; David Rogers; Ian J. Taylor; Monte Goode; Fabio Silva; Eddie Al-Shakarchi; Gaurang Mehta; Andrew Jones; Ewa Deelman,,works2012.txt
+7,2012,paper,Modeling and Querying Scientific Workflow Provenance in the D-OPM,Víctor Cuevas-Vicenttín; Saumen C. Dey; Michael Li Yuan Wang; Tianhong Song; Bertram Ludäscher,,works2012.txt
+7,2012,paper,Handling Failures in Parallel Scientific Workflows Using Clouds,Flavio Costa; Daniel de Oliveira; Kary A. C. S. Ocaña; Eduardo S. Ogasawara; Jonas Dias; Marta Mattoso,,works2012.txt
+7,2012,paper,Integrating Policy with Scientific Workflow Management for Data-Intensive Applications,Ann L. Chervenak; David E. Smith; Weiwei Chen; Ewa Deelman,,works2012.txt
+7,2012,paper,Planning Data Intensive Workflows on Inter-domain Resources Using the Network Service Interface (NSI),Zhiming Zhao; Jeroen van der Ham; Arie Taal; Ralph Koning; Cosmin Dumitru; Adianto Wibisono; Paola Grosso; Cees de Laat,,works2012.txt
+7,2012,paper,Acceleration of Data-Intensive Workflow Applications by Using File Access History,Miki Horiuchi; Kenjiro Taura,,works2012.txt
 8,2013,paper,On assisting scientific data curation in collection-based dataflows using labels,Pinar Alper; Carole A. Goble; Khalid Belhajjame,,works2013.txt
 8,2013,paper,The demand for consistent web-based workflow editors,Sandra Gesing; Malcolm P. Atkinson; Iraklis A. Klampanos; Michelle Galea; Michael R. Berthold; Roberto Barbera; Diego Scardaci; Gábor Terstyánszky; Tamas Kiss; Peter Kacsuk,,works2013.txt
 8,2013,paper,Static compiler analysis for workflow provenance,Devarshi Ghoshal; Arun Chauhan; Beth Plale,,works2013.txt
@@ -102,7 +114,7 @@ edition,year,kind,title,people,session,programme
 11,2016,paper,Performance Characterization of Scientific Workflows for the Optimal Use of Burst Buffers,Christopher S. Daley; Devarshi Ghoshal; Glenn K. Lockwood; Sudip S. Dosanjh; Lavanya Ramakrishnan; Nicholas J. Wright,,works2016.txt
 11,2016,paper,Towards Serverless Execution of Scientific Workflows - HyperFlow Case Study,Maciej Malawski,,works2016.txt
 11,2016,paper,"Applications of the FACE-IT Data Science Portal and Workflow Engine for Operational Food Quality Prediction and Assessment: Mussel Farm Monitoring in the Bay of Napoli, Italy",Raffaele Montella; Alison Brizius; Diana Di Luccio; Cheryl H. Porter; Joshua Elliott; Ravi K. Madduri; David Kelly; Angelo Riccio; Ian T. Foster,,works2016.txt
-11,2016,paper,Energy-efficient Mapping of Big Data Workflows under Deadline Constraints,Tong Shu; Chase Qishi Wu,,works2016.txt
+11,2016,paper,Energy-efficient Mapping of Big Data Workflows under Deadline Constraints,Tong Shu; Qishi Wu,,works2016.txt
 11,2016,paper,Using Simple PID Controllers to Prevent and Mitigate Faults in Scientific Workflows,Rafael Ferreira da Silva; Rosa Filgueira; Ewa Deelman; Erola Pairo-Castineira; Ian Michael Overton; Malcolm P. Atkinson,,works2016.txt
 11,2016,paper,SLA-aware Interactive Workflow Assistant for HPC Parameter Sweeping Experiments,Bruno Silva; Marco Aurélio Stelmar Netto; Renato Luiz de Freitas Cunha,,works2016.txt
 11,2016,paper,Integrating Domain-Data Steering with Code-Profiling Tools to Debug Data-Intensive Workflows,Vítor Silva; Leonardo Neves; Renan Souza; Alvaro L. G. A. Coutinho; Daniel de Oliveira; Marta Mattoso,,works2016.txt
@@ -125,7 +137,7 @@ edition,year,kind,title,people,session,programme
 13,2018,paper,DagOn*: Executing Direct Acyclic Graphs as Parallel Jobs on Anything,Raffaele Montella; Diana Di Luccio; Sokol Kosta,,works2018.txt
 14,2019,paper,A Performance Comparison of Dask and Apache Spark for Data-Intensive Neuroimaging Pipelines,Mathieu Dugré; Valérie Hayot-Sasson; Tristan Glatard,,works2019.txt
 14,2019,paper,A Codesign Framework for Online Data Analysis and Reduction,Kshitij Mehta; Ian T. Foster; Scott Klasky; Bryce Allen; Matthew Wolf; Jeremy Logan; Eric Suchyta; Jong Choi; Keichi Takahashi; Igor Yakushin; Todd S. Munson,,works2019.txt
-14,2019,paper,On a Parallel Spark Workflow for Frequent Itemset Mining Based on Array Prefix-Tree,Xinzheng Niu; Mideng Qian; Chase Qishi Wu; Aiqin Hou,,works2019.txt
+14,2019,paper,On a Parallel Spark Workflow for Frequent Itemset Mining Based on Array Prefix-Tree,Xinzheng Niu; Mideng Qian; Qishi Wu; Aiqin Hou,,works2019.txt
 14,2019,paper,Comparing GPU Power and Frequency Capping: A Case Study with the MuMMI Workflow,Tapasya Patki; Zachary Frye; Harsh Bhatia; Francesco Di Natale; James N. Glosli; Helgi I. Ingólfsson; Barry Rountree,,works2019.txt
 14,2019,paper,Provenance Data in the Machine Learning Lifecycle in Computational Science and Engineering,Renan Souza; Patrick Valduriez; Marta Mattoso; Renato Cerqueira; Marco Aurélio Stelmar Netto; Leonardo Azevedo; Vítor Lourenço; Elton F. de Souza Soares; Raphael Thiago; Rafael Brandão; Daniel Civitarese; Emilio Vital Brazil; Márcio Ferreira Moreno,,works2019.txt
 14,2019,paper,A Top-Down Performance Analysis Methodology for Workflows: Tracking Performance Issues from Overview to Individual Operations,Ronny Tschüter; Christian Herold; William R. Williams; Maximilian Knespel; Matthias Weber,,works2019.txt
