@@ -18,7 +18,7 @@
 - {n: 4, year: 2009, dates: "November 16, 2009", place: "Portland, Oregon, USA", web: "https://dblp.org/rec/conf/sc/2009works.html", program: "works2009.txt", checked: true, host: sc}   # 4th WORKS
 - {n: 5, year: 2010, dates: "November 14, 2010", place: "New Orleans, Louisiana, USA", web: "https://doi.org/10.1109/works.2010.5671879", program: "works2010.txt", checked: true, host: sc}   # 5th WORKS
 - {n: 6, year: 2011, dates: "November 14, 2011", place: "Seattle, Washington, USA", web: "https://dl.acm.org/citation.cfm?id=2110497", program: "works2011.txt", checked: true, host: sc}   # 6th WORKS
-- {n: 7, year: 2012, dates: "November 12, 2012", place: "Salt Lake City, Utah, USA", web: "", program: "", checked: false, host: sc}   # 7th WORKS
+- {n: 7, year: 2012, dates: "November 12, 2012", place: "Salt Lake City, Utah, USA", web: "https://ieeexplore.ieee.org/xpl/conhome/6494369/proceeding", program: "works2012.txt", checked: true, host: sc}   # 7th WORKS
 - {n: 8, year: 2013, dates: "November 17, 2013", place: "Denver, Colorado, USA", web: "https://dl.acm.org/citation.cfm?id=2534248", program: "works2013.txt", checked: true, host: sc}   # 8th WORKS
 - {n: 9, year: 2014, dates: "November 16, 2014", place: "New Orleans, Louisiana, USA", web: "https://ieeexplore.ieee.org/xpl/conhome/7015729/proceeding", program: "works2014.txt", checked: true, host: sc}   # 9th WORKS
 - {n: 10, year: 2015, dates: "November 15, 2015", place: "Austin, Texas, USA", web: "https://doi.org/10.1145/2822332", program: "works2015.txt", checked: true, host: sc}   # 10th WORKS

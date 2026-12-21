@@ -4,7 +4,7 @@
 # GAP: no sessions or session chairs yet.
 Publish/subscribe as a model for scientific workflow interoperability | Ahmed Alqaoud {Ahmed Alqaoud Dblpbdxhffe}; Ian J. Taylor {Ian J. Taylor Dblpagxdfej}; Andrew Jones {Andrew Jones Dblpbfxgjbf}
 A navigation model for exploring scientific workflow provenance graphs | Manish Kumar Anand {Manish Kumar Anand Dblpcfxehdh}; Shawn Bowers {Shawn Bowers Dblpfixfhg}; Bertram Ludäscher {Bertram Ludäscher Dblplxbertramludascher}
-Scheduling data-intensive workflows on storage constrained resources | Shishir Bharathi {Shishir Bharathi Dblpjixdhgd}; Ann L. Chervenak {Ann Chervenak Dblpbhxbgej}
+Scheduling data-intensive workflows on storage constrained resources | Shishir Bharathi {Shishir Bharathi Dblpjixdhgd}; Ann L. Chervenak {Ann L. Chervenak Dblpbhxbgej}
 Pipeline-centric provenance model | Paul Groth {Paul Groth Dblpgxptgroth}; Ewa Deelman {Ewa Deelman Dblpdxewadeelman}; Gideon Juve {Gideon Juve Dblpdaxhffe}; Gaurang Mehta {Gaurang Mehta Dblpmxgaurangmehta}; G. Bruce Berriman {G. Bruce Berriman Dblpcbxgbfa}
 Web enabling desktop workflow applications | Andrew Harrison {Andrew Harrison Dblpiexbcedyb}; Ian J. Taylor {Ian J. Taylor Dblpagxdfej}
 A simulation toolkit to investigate the effects of grid characteristics on workflow completion time | Michael O. McCracken {Michael O. McCracken Dblpcbxcheb}; Allan Snavely {Allan Snavely Dblpffxbbde}
