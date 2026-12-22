@@ -1,6 +1,6 @@
 # WORKS Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/WORKS_atlas/**
+**Open the atlas: https://atlas-science.github.io/WORKS_atlas/**
 
 A map of the people of **WORKS, the Workshop on Workflows in Support of Large-Scale Science**: a workshop on scientific workflows: chains of computing steps that run large scientific analyses automatically.
 
